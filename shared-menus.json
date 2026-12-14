@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "15067d2ae1991c625bf7b047ba1f51d46ce1d65bc3c178ef42e77251e3d8133c",
+  "revision": "1819e6d7e3365e6b9f2465804e0add353758bd6cf16600a5b7f54c38cd52c713",
   "boards": [
     {
       "id": "board-1791245670929-v5tbu",
@@ -10,6 +10,17 @@
       "category": "유통지원팀 할일",
       "description": "",
       "art": "tasks",
+      "color": "slate",
+      "custom": true
+    },
+    {
+      "id": "board-1797220736224-9592b",
+      "name": "공급위험관리",
+      "url": "https://partner.daewoong.co.kr/supply-alert/",
+      "kind": "external",
+      "category": "내 링크",
+      "description": "",
+      "art": "target",
       "color": "slate",
       "custom": true
     },
